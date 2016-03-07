@@ -3,6 +3,8 @@
 
 - [hdodenhof/CircleImageView](https://github.com/hdodenhof/CircleImageView)
 
+- [GalleryFinal](https://github.com/pengjianbo/GalleryFinal)
+
 #### SwitchButton
 ----
 

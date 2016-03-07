@@ -20,3 +20,8 @@
 ----
 
 - [Android-RoundCornerProgressBar](https://github.com/akexorcist/Android-RoundCornerProgressBar)
+
+#### Dialog
+----
+
+- [sweet-alert-dialog](https://github.com/pedant/sweet-alert-dialog)

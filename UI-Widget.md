@@ -8,3 +8,8 @@
 ----
 
 - [android-autofittextview](https://github.com/grantland/android-autofittextview)
+
+#### ProgressBar
+----
+
+- [Android-RoundCornerProgressBar](https://github.com/akexorcist/Android-RoundCornerProgressBar)

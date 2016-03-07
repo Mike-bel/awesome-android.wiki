@@ -13,3 +13,5 @@
 1. [Swipecards](https://github.com/Diolor/Swipecards)
 
 2. [DrawerArrowDrawable](https://github.com/ChrisRenke/DrawerArrowDrawable)
+
+3. [DragLayout](https://github.com/BlueMor/DragLayout)

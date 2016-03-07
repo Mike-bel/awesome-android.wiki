@@ -7,3 +7,5 @@
 ----
 
 1. [hellocharts-android](https://github.com/lecho/hellocharts-android)
+
+2. [XCL-Charts](https://github.com/xcltapestry/XCL-Charts)

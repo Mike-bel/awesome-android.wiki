@@ -1,7 +1,9 @@
 #### Calendar
 ----
 
-1. [JTCalendar](https://github.com/jonathantribouharet/JTCalendar)
+1. [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
+
+2. [JTCalendar](https://github.com/jonathantribouharet/JTCalendar)
 
 #### Charts
 ----

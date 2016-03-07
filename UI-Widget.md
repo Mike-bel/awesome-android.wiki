@@ -3,6 +3,8 @@
 
 - [hdodenhof/CircleImageView](https://github.com/hdodenhof/CircleImageView)
 
+- [android-crop](https://github.com/jdamcd/android-crop)
+
 - [GalleryFinal](https://github.com/pengjianbo/GalleryFinal)
 
 #### SwitchButton

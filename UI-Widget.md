@@ -9,6 +9,8 @@
 
 - [android-autofittextview](https://github.com/grantland/android-autofittextview)
 
+- [ExpandableTextView](https://github.com/Manabu-GT/ExpandableTextView)
+
 #### ProgressBar
 ----
 

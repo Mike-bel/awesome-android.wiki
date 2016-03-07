@@ -16,6 +16,8 @@
 
 - [ExpandableTextView](https://github.com/Manabu-GT/ExpandableTextView)
 
+- [TimelyTextView](https://github.com/adnan-SM/TimelyTextView)
+
 #### ProgressBar
 ----
 

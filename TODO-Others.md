@@ -15,3 +15,7 @@
 2. [DrawerArrowDrawable](https://github.com/ChrisRenke/DrawerArrowDrawable)
 
 3. [DragLayout](https://github.com/BlueMor/DragLayout)
+
+#### Category Four
+
+1. [ProgressBar](https://github.com/cr1944/ProgressBar)

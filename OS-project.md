@@ -16,3 +16,8 @@
 ----
 
 1. [JamsMusicPlayer](https://github.com/psaravan/JamsMusicPlayer)
+
+#### Media Player
+----
+
+1. [VitamioBundle](https://github.com/yixia/VitamioBundle)

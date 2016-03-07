@@ -1,3 +1,8 @@
+#### ImageView
+----
+
+- [hdodenhof/CircleImageView](https://github.com/hdodenhof/CircleImageView)
+
 #### SwitchButton
 ----
 

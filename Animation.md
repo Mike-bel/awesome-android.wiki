@@ -2,9 +2,11 @@
 
 1. [ListViewAnimations](https://github.com/nhaarman/ListViewAnimations)
 
-2. [AndroidSwipeLayout](https://github.com/daimajia/AndroidSwipeLayout)
+2. [SuperRecyclerView](https://github.com/Malinskiy/SuperRecyclerView)
 
-3. [SwipeMenuListView](https://github.com/baoyongzhang/SwipeMenuListView)
+3. [AndroidSwipeLayout](https://github.com/daimajia/AndroidSwipeLayout)
+
+4. [SwipeMenuListView](https://github.com/baoyongzhang/SwipeMenuListView)
 
 #### ActionBar
 

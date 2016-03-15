@@ -14,3 +14,10 @@
 ----
 
 1. [butterknife](https://github.com/JakeWharton/butterknife)
+
+2. [androidannotations](https://github.com/excilys/androidannotations)
+
+#### Event Handler
+----
+
+1. [EventBus](https://github.com/greenrobot/EventBus)

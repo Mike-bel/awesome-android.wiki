@@ -5,6 +5,8 @@
 
 2. [android-async-http](https://github.com/loopj/android-async-http)
 
+3. [okhttp](https://github.com/square/okhttp)
+
 #### Image Loader
 ----
 

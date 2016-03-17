@@ -1,6 +1,8 @@
 #### Http Connection
 ----
 
+1. [retrofit](https://github.com/square/retrofit)
+
 1. [volley](https://github.com/mcxiaoke/android-volley)
 
 2. [android-async-http](https://github.com/loopj/android-async-http)

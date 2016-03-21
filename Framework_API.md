@@ -35,3 +35,8 @@
 ----
 
 1. [EventBus](https://github.com/greenrobot/EventBus)
+
+#### hot-fix
+----
+
+1. [AndFix](https://github.com/alibaba/AndFix)

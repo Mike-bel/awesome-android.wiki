@@ -21,13 +21,15 @@
 
 1. [butterknife](https://github.com/JakeWharton/butterknife)
 
-2. [dagger](https://github.com/square/dagger)
+2. [dagger 2](https://github.com/google/dagger)
 
-3. [roboguice](https://github.com/roboguice/roboguice)
+3. [dagger 1](https://github.com/square/dagger)
 
-4. [DataBinding](https://github.com/LyndonChin/MasteringAndroidDataBinding)
+4. [roboguice](https://github.com/roboguice/roboguice)
 
-5. [androidannotations](https://github.com/excilys/androidannotations)
+5. [DataBinding](https://github.com/LyndonChin/MasteringAndroidDataBinding)
+
+6. [androidannotations](https://github.com/excilys/androidannotations)
 
 #### Event Handler
 ----

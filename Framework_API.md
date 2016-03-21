@@ -16,12 +16,18 @@
 
 2. [glide](https://github.com/bumptech/glide)
 
-#### View Inject
+#### DI Framework
 ----
 
 1. [butterknife](https://github.com/JakeWharton/butterknife)
 
-2. [androidannotations](https://github.com/excilys/androidannotations)
+2. [dagger](https://github.com/square/dagger)
+
+3. [roboguice](https://github.com/roboguice/roboguice)
+
+4. [DataBinding](https://github.com/LyndonChin/MasteringAndroidDataBinding)
+
+5. [androidannotations](https://github.com/excilys/androidannotations)
 
 #### Event Handler
 ----

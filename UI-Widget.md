@@ -1,7 +1,8 @@
 #### ImageView
 ----
+- [SelectableRoundedImageView](https://github.com/pungrue26/SelectableRoundedImageView)
 
-- [hdodenhof/CircleImageView](https://github.com/hdodenhof/CircleImageView)
+- [CircleImageView](https://github.com/hdodenhof/CircleImageView)
 
 - [PhotoView](https://github.com/chrisbanes/PhotoView)
 

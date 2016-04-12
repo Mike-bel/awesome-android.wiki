@@ -8,6 +8,8 @@
 
 4. [SwipeMenuListView](https://github.com/baoyongzhang/SwipeMenuListView)
 
+5. [RecyclerViewItemAnimators](https://github.com/gabrielemariotti/RecyclerViewItemAnimators)
+
 #### ActionBar
 
 1. [FadingActionBar](https://github.com/ManuelPeinado/FadingActionBar)

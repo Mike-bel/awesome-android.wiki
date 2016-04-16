@@ -12,6 +12,8 @@
 
 - [cropper](https://github.com/edmodo/cropper)
 
+- [android-gpuimage](https://github.com/CyberAgent/android-gpuimage)
+
 #### SwitchButton
 ----
 

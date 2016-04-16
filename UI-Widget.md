@@ -10,6 +10,8 @@
 
 - [GalleryFinal](https://github.com/pengjianbo/GalleryFinal)
 
+- [cropper](https://github.com/edmodo/cropper)
+
 #### SwitchButton
 ----
 

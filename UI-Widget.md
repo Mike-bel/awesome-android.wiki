@@ -14,6 +14,8 @@
 
 - [android-gpuimage](https://github.com/CyberAgent/android-gpuimage)
 
+- [PhotoEditDemo](https://github.com/jarlen/PhotoEditDemo)
+
 #### SwitchButton
 ----
 

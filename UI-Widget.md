@@ -12,6 +12,8 @@
 
 - [cropper](https://github.com/edmodo/cropper)
 
+- [scissors](https://github.com/lyft/scissors)
+
 - [android-gpuimage](https://github.com/CyberAgent/android-gpuimage)
 
 - [PhotoEditDemo](https://github.com/jarlen/PhotoEditDemo)

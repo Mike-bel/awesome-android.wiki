@@ -16,6 +16,8 @@
 
 2. [glide](https://github.com/bumptech/glide)
 
+3. [picasso](https://github.com/square/picasso)
+
 #### DI Framework
 ----
 

@@ -18,6 +18,11 @@
 
 3. [picasso](https://github.com/square/picasso)
 
+#### SQLite
+----
+
+1. [greenDAO](https://github.com/greenrobot/greenDAO)
+
 #### DI Framework
 ----
 

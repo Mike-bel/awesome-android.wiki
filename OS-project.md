@@ -1,16 +1,16 @@
 #### Calendar
 ----
 
-1. [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
-
-2. [JTCalendar](https://github.com/jonathantribouharet/JTCalendar)
+1. [JTCalendar](https://github.com/jonathantribouharet/JTCalendar)
 
 #### Charts
 ----
 
-1. [hellocharts-android](https://github.com/lecho/hellocharts-android)
+1. [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
 
-2. [XCL-Charts](https://github.com/xcltapestry/XCL-Charts)
+2. [hellocharts-android](https://github.com/lecho/hellocharts-android)
+
+3. [XCL-Charts](https://github.com/xcltapestry/XCL-Charts)
 
 #### Music Player
 ----

@@ -21,3 +21,8 @@
 ----
 
 1. [VitamioBundle](https://github.com/yixia/VitamioBundle)
+
+#### Others
+----
+
+1. [InstaMaterial](https://github.com/frogermcs/InstaMaterial)

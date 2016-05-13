@@ -14,6 +14,11 @@
 
 1. [FadingActionBar](https://github.com/ManuelPeinado/FadingActionBar)
 
+
+#### Loading
+
+1. [zzz40500/android-shapeLoadingView](https://github.com/zzz40500/android-shapeLoadingView)
+
 #### others
 
 1. [BaseAnimation](https://github.com/z56402344/BaseAnimation)

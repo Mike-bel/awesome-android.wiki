@@ -10,6 +10,8 @@
 
 - [GalleryFinal](https://github.com/pengjianbo/GalleryFinal)
 
+- [Yalantis/uCrop](https://github.com/Yalantis/uCrop)
+
 - [cropper](https://github.com/edmodo/cropper)
 
 - [scissors](https://github.com/lyft/scissors)

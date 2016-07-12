@@ -1,3 +1,10 @@
 1. [SpringIndicator](https://github.com/chenupt/SpringIndicator)
 
 2. [InkPageIndicator](https://github.com/Commit451/InkPageIndicator)
+
+#### For study
+---- 
+
+1. [TabPagerIndicatorDemo](https://github.com/shanyao0/TabPagerIndicatorDemo)
+
+1. [MagicIndicator](https://github.com/hackware1993/MagicIndicator)

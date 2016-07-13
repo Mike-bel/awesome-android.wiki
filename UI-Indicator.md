@@ -2,6 +2,8 @@
 
 2. [InkPageIndicator](https://github.com/Commit451/InkPageIndicator)
 
+3. [SmartTabLayout](https://github.com/ogaclejapan/SmartTabLayout)
+
 #### For study
 ---- 
 

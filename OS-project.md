@@ -26,3 +26,5 @@
 ----
 
 1. [InstaMaterial](https://github.com/frogermcs/InstaMaterial)
+
+2. [SimplifyReader](https://github.com/SkillCollege/SimplifyReader)

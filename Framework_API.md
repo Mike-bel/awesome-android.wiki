@@ -56,3 +56,5 @@
 ----
 
 1. [orhanobut/logger](https://github.com/orhanobut/logger)
+
+2. [JakeWharton/timber](https://github.com/JakeWharton/timber)

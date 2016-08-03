@@ -22,6 +22,8 @@
 
 1. [VitamioBundle](https://github.com/yixia/VitamioBundle)
 
+2. [xiongwei-git/AndroidVideoPlayer](https://github.com/xiongwei-git/AndroidVideoPlayer)
+
 #### Others
 ----
 

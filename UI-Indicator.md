@@ -4,6 +4,8 @@
 
 3. [SmartTabLayout](https://github.com/ogaclejapan/SmartTabLayout)
 
+4. [CircleIndicator](https://github.com/ongakuer/CircleIndicator)
+
 #### For study
 ---- 
 

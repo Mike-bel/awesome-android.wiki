@@ -11,4 +11,6 @@
 
 1. [TabPagerIndicatorDemo](https://github.com/shanyao0/TabPagerIndicatorDemo)
 
-1. [MagicIndicator](https://github.com/hackware1993/MagicIndicator)
+2. [MagicIndicator](https://github.com/hackware1993/MagicIndicator)
+
+3. [CircleIndicator](https://github.com/ongakuer/CircleIndicator)

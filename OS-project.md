@@ -17,6 +17,8 @@
 
 1. [JamsMusicPlayer](https://github.com/psaravan/JamsMusicPlayer)
 
+2. [UniversalMusicPlayer](https://github.com/googlesamples/android-UniversalMusicPlayer)
+
 #### Media Player
 ----
 

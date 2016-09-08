@@ -30,3 +30,7 @@
 1. [InstaMaterial](https://github.com/frogermcs/InstaMaterial)
 
 2. [SimplifyReader](https://github.com/SkillCollege/SimplifyReader)
+
+#### OS projects
+
+1. [drakeet/Meizhi](https://github.com/drakeet/Meizhi)

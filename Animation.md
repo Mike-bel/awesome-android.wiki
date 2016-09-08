@@ -24,3 +24,5 @@
 1. [BaseAnimation](https://github.com/z56402344/BaseAnimation)
 
 2. [LikeAnimation](https://github.com/frogermcs/LikeAnimation)
+
+3. [Material-Animations](https://github.com/lgvalle/Material-Animations)

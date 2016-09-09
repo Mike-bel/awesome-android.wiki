@@ -35,4 +35,6 @@
 
 #### OS projects
 
-1. [drakeet/Meizhi](https://github.com/drakeet/Meizhi)
+1. [plaid](https://github.com/nickbutcher/plaid)
+
+2. [drakeet/Meizhi](https://github.com/drakeet/Meizhi)

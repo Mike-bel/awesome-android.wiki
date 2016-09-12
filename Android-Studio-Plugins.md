@@ -17,3 +17,7 @@
 ## Translation
 
 - [ECTranslation](https://github.com/Skykai521/ECTranslation)
+
+## Command
+
+- [ADB Idea](https://github.com/pbreault/adb-idea)

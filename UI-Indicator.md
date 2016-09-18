@@ -13,4 +13,4 @@
 
 2. [MagicIndicator](https://github.com/hackware1993/MagicIndicator)
 
-3. [CircleIndicator](https://github.com/ongakuer/CircleIndicator)
+3. [MaterialPagerIndicator](https://github.com/amlcurran/MaterialPagerIndicator)

@@ -26,3 +26,5 @@
 2. [LikeAnimation](https://github.com/frogermcs/LikeAnimation)
 
 3. [Material-Animations](https://github.com/lgvalle/Material-Animations)
+
+4. [CoolAnim](https://github.com/huazhiyuan2008/CoolAnim)

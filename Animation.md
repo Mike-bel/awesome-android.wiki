@@ -10,6 +10,8 @@
 
 5. [RecyclerViewItemAnimators](https://github.com/gabrielemariotti/RecyclerViewItemAnimators)
 
+6. [RecyclerViewCardGallery](https://github.com/huazhiyuan2008/RecyclerViewCardGallery)
+
 #### ActionBar
 
 1. [FadingActionBar](https://github.com/ManuelPeinado/FadingActionBar)

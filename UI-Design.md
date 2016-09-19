@@ -24,3 +24,14 @@
 - [ShowTipsView](https://github.com/fredericojssilva/ShowTipsView)
 
 - [GuideView-master](https://github.com/qiushi123/GuideView-master)
+
+## BlurView
+---
+
+- [Dimezis/BlurView](https://github.com/Dimezis/BlurView)
+
+- [wasabeef/Blurry](https://github.com/wasabeef/Blurry)
+
+- [500px/500px-android-blur](https://github.com/500px/500px-android-blur)
+
+- [PomepuyN/BlurEffectForAndroidDesign](https://github.com/PomepuyN/BlurEffectForAndroidDesign)

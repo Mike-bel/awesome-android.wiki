@@ -60,7 +60,7 @@
 
 6. [eleme/Amigo](https://github.com/eleme/Amigo)
 
-Reference: [http://mp.weixin.qq.com/s?__biz=MzAwNDY1ODY2OQ==&mid=2649286384&idx=1&sn=f1aff31d6a567674759be476bcd12549&scene=0#rd&utm_source=tuicool&utm_medium=referral](http://mp.weixin.qq.com/s?__biz=MzAwNDY1ODY2OQ==&mid=2649286384&idx=1&sn=f1aff31d6a567674759be476bcd12549&scene=0#rd&utm_source=tuicool&utm_medium=referral)
+Reference: [微信 Tinker 热补丁的一切都在这里,包括源码 (一)](http://mp.weixin.qq.com/s?__biz=MzAwNDY1ODY2OQ==&mid=2649286384&idx=1&sn=f1aff31d6a567674759be476bcd12549&scene=0#rd&utm_source=tuicool&utm_medium=referral)
 
 #### Log
 ----

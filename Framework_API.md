@@ -48,9 +48,19 @@
 #### hot-fix
 ----
 
-1. [AndFix](https://github.com/alibaba/AndFix)
+1. [alibaba/AndFix](https://github.com/alibaba/AndFix)
 
-2. [dexposed](https://github.com/alibaba/dexposed)
+2. [alibaba/dexposed](https://github.com/alibaba/dexposed)
+
+3. [Tencent/tinker](https://github.com/Tencent/tinker)
+
+4. [jasonross/Nuwa](https://github.com/jasonross/Nuwa)
+
+5. [dodola/RocooFix](https://github.com/dodola/RocooFix)
+
+6. [eleme/Amigo](https://github.com/eleme/Amigo)
+
+Reference: [http://mp.weixin.qq.com/s?__biz=MzAwNDY1ODY2OQ==&mid=2649286384&idx=1&sn=f1aff31d6a567674759be476bcd12549&scene=0#rd&utm_source=tuicool&utm_medium=referral](http://mp.weixin.qq.com/s?__biz=MzAwNDY1ODY2OQ==&mid=2649286384&idx=1&sn=f1aff31d6a567674759be476bcd12549&scene=0#rd&utm_source=tuicool&utm_medium=referral)
 
 #### Log
 ----

@@ -29,6 +29,8 @@
 
 3. [CoolAnim](https://github.com/huazhiyuan2008/CoolAnim)
 
+4. [xmuSistone/android-page-transition](https://github.com/xmuSistone/android-page-transition)
+
 #### others
 
 1. [BaseAnimation](https://github.com/z56402344/BaseAnimation)

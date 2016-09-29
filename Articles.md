@@ -1,8 +1,8 @@
-# Animation
-
-## 设计模式
+# 设计模式
 
 - [23 种设计模式](http://wiki.jikexueyuan.com/project/java-design-pattern/)
+
+# Animation
 
 ## PropertyAnimator（属性动画）
 

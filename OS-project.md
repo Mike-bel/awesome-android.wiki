@@ -24,6 +24,8 @@
 
 1. [Bilibili/ijkplayer](https://github.com/Bilibili/ijkplayer)
 
+2. [PLDroidPlayer](https://github.com/pili-engineering/PLDroidPlayer)
+
 1. [VitamioBundle](https://github.com/yixia/VitamioBundle)
 
 2. [xiongwei-git/AndroidVideoPlayer](https://github.com/xiongwei-git/AndroidVideoPlayer)

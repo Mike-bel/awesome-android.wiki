@@ -45,6 +45,8 @@
 
 - [sweet-alert-dialog](https://github.com/pedant/sweet-alert-dialog)
 
+- [android-adDialog](https://github.com/yipianfengye/android-adDialog)
+
 #### AbsListView
 ----
 

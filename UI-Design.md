@@ -34,4 +34,6 @@
 
 - [500px/500px-android-blur](https://github.com/500px/500px-android-blur)
 
+- [android-stackblur](https://github.com/kikoso/android-stackblur)
+
 - [PomepuyN/BlurEffectForAndroidDesign](https://github.com/PomepuyN/BlurEffectForAndroidDesign)

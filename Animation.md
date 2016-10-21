@@ -39,6 +39,8 @@
 
 1. [InfiniteCycleViewPager](https://github.com/DevLight-Mobile-Agency/InfiniteCycleViewPager)
 
+2. [FanLayoutManager](https://github.com/Cleveroad/FanLayoutManager)
+
 #### others
 
 1. [BaseAnimation](https://github.com/z56402344/BaseAnimation)

@@ -41,6 +41,8 @@
 
 2. [FanLayoutManager](https://github.com/Cleveroad/FanLayoutManager)
 
+3. [SlidingTutorial-Android](https://github.com/Cleveroad/SlidingTutorial-Android)
+
 #### others
 
 1. [BaseAnimation](https://github.com/z56402344/BaseAnimation)

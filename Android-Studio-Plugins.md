@@ -8,7 +8,7 @@
 
 References:[[译] 怎样用 JRebel for Android](http://www.jianshu.com/p/be33792f1808)
 
-## Code
+## Coding
 
 - [Android Parcelable code generator](https://plugins.jetbrains.com/plugin/7332?pr=androidstudio)
 
@@ -27,3 +27,9 @@ References:[[译] 怎样用 JRebel for Android](http://www.jianshu.com/p/be33792
 ## Command
 
 - [ADB Idea](https://github.com/pbreault/adb-idea)
+
+## Analysic
+
+- [methodscount](http://www.methodscount.com/plugins)
+
+- [apk-method-count](http://inloop.github.io/apk-method-count/)

@@ -45,6 +45,8 @@
 
 1. [EventBus](https://github.com/greenrobot/EventBus)
 
+2. [otto](https://github.com/square/otto)
+
 #### hot-fix
 ----
 
